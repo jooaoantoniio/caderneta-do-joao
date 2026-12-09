@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.caderneta_do_joao.twa",
+      "sha256_cert_fingerprints": [
+        "6B:50:94:31:7C:FA:30:7B:FD:39:46:B4:41:38:FC:04:39:06:5B:20:A6:84:9A:E4:BD:78:CA:AD:42:98:19:D8"
+      ]
+    }
+  }
+]

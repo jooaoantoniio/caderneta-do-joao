@@ -1,6 +1,6 @@
 {
-  "name": "Controle Financeiro da Familia",
-  "short_name": "Financas",
+  "name": "Caderneta do João",
+  "short_name": "Caderneta",
   "start_url": "/lancamentos",
   "scope": "/",
   "display": "standalone",
